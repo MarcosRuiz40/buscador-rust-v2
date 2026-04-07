@@ -1,1 +1,1 @@
-D:\proyectoBuscadorV2\proyecto_buscador_v2\target\debug\proyecto_buscador_v2.exe: D:\proyectoBuscadorV2\proyecto_buscador_v2\src\main.rs
+D:\proyectoBuscadorV2\proyecto_buscador_v2\target\debug\proyecto_buscador_v2.exe: D:\proyectoBuscadorV2\proyecto_buscador_v2\src\main.rs D:\proyectoBuscadorV2\proyecto_buscador_v2\src\modulos\archivo.rs D:\proyectoBuscadorV2\proyecto_buscador_v2\src\modulos\args.rs D:\proyectoBuscadorV2\proyecto_buscador_v2\src\modulos\busqueda.rs D:\proyectoBuscadorV2\proyecto_buscador_v2\src\modulos\mod.rs
