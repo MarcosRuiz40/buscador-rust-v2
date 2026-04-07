@@ -26,9 +26,12 @@ Las coincidencias son: 2
 * Iteración con `.Line()` y `.Enumerate`
 
 ## Aprendizajes 
-Este proyecto me permitió practicar 
 
-* Manejo de archivos con std::env
-* Iteraciones con (`.lines()`, `.enumerate()`)
-* Un poco de manejo de errores
-* Manejo de Vec<String>
+En esta versión trabajé:
+
+- Modularización en Rust
+- Separación de responsabilidades
+- Uso de funciones con parámetros y retorno
+- Manejo de errores
+
+Este proyecto fue desarrollado como práctica, con enfoque a entender como se puede modularizar un proyecto en RUST.
