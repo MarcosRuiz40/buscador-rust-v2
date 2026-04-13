@@ -3,13 +3,17 @@ Herramienta CLI desarrollada en el lenguaje RUST que permite buscar palabras en 
 
 ## Ejecución rápida
 ```
-cargo run <archivo> <palabra>
+cargo run <archivo> <palabra> <-i>
 ```
+## Ejemplo con flag
+cargo run archivo.txt rust -i
+
 ## Funcionalidades 
 * Leer archivo
 * Busca las coincidencias dentro del mismo
-* Ignora las mayúsculas y minúsculas
-* Cuentas las coincidencias 
+* Ignora las mayúsculas y minúsculas con -i que le pasamos en la terminal
+* Cuentas las coincidencias
+
 
 ## Ejemplo
 ```
@@ -33,5 +37,6 @@ En esta versión trabajé:
 - Separación de responsabilidades
 - Uso de funciones con parámetros y retorno
 - Manejo de errores
+- Uso de flags
 
 Este proyecto fue desarrollado como práctica, con enfoque a entender como se puede modularizar un proyecto en RUST.
